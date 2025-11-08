@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NS_BOUKET🌸</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    /* RESET DASAR */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    /* BODY */
+    body {
+        font-family: "Poppins", Arial, sans-serif;
+        background-color: #fff9fb;
+        color: #333;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    /* HEADER */
+    header {
+        background-color: #ff99bb;
+        color: white;
+        text-align: center;
+        padding: 1rem 0;
+        font-size: 1.5rem;
+        font-weight: bold;
+        letter-spacing: 1px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+        background-color: #ffe3ec;
+        text-align: center;
+        padding: 0.8rem 0;
+    }
+
+    nav a {
+        color: #ff6699;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 0 10px;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        color: #ff3366;
+    }
+
+    /* MAIN CONTENT */
+    main {
+        flex: 1;
+    }
+
+    /* CONTAINER untuk Grid Produk */
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* CARD PRODUK */
+    .card {
+        background-color: white; 
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        overflow: hidden; 
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        position: relative; 
+        display: flex; 
+        flex-direction: column; 
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* PENGATURAN GAMBAR */
+    .card img {
+        width: 100%;
+        height: 385px; 
+        object-fit: cover; 
+        display: block; 
+        flex-shrink: 0; 
+    }
+
+    /* OVERLAY BLUR UNTUK NAMA DAN HARGA */
+    .card-content-overlay {
+        position: absolute; /* Posisikan relatif terhadap .card */
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 15px 10px 15px; /* Padding lebih besar untuk mengisi area */
+        color: #333; 
+        text-shadow: 0 0 5px rgba(255,255,255,0.7); 
+
+        /* Efek blur transparan */
+        background-color: rgba(255, 255, 255, 0.4); 
+        backdrop-filter: blur(8px); 
+        -webkit-backdrop-filter: blur(8px); 
+        
+        /* Tambahkan flex untuk mengatur konten vertikal di dalam overlay */
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* Pusatkan secara vertikal jika ada ruang */
+        min-height: 80px; /* Tinggi minimum untuk overlay, sesuaikan */
+    }
+
+    .card h3 {
+        margin: 0; /* Hilangkan margin untuk kontrol penuh dari padding overlay */
+        font-size: 1rem; /* Ukuran font lebih kecil */
+        color: #444; 
+    }
+
+    .card p {
+        margin: 5px 0 0; /* Margin disesuaikan */
+        font-weight: bold;
+        color: #ff3366; 
+        font-size: 0.9rem; /* Ukuran font lebih kecil */
+    }
+
+    /* FOOTER */
+    footer {
+        background-color: #ff99bb;
+        color: white;
+        text-align: center;
+        padding: 1rem 0;
+        font-size: 0.9rem;
+        margin-top: auto;
+    }
+</style>
+
+</head>
+
+<body>
+    <header>Katalog NS_BOUKET🌸</header>
+
+    <!-- <nav>
+        <a href="#koleksi">Koleksi</a> |
+        <a href="https://wa.me/[NOMOR WA ANDA]" target="_blank">Hubungi Kami</a>
+    </nav> -->
+
+    <main>
+        <div id="koleksi" class="container">
+            <div class="card">
+                <img src="images/paket 1.jpeg" alt="Buket Mawar Merah">
+                <div class="card-content-overlay">
+                    <h3>Mawar mix pikok</h3>
+                    <p>Rp 50.000</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/paket 2.jpeg" alt="Buket Gerbera Mix">
+                <div class="card-content-overlay">
+                    <h3>Mawar mix gerbera pikok</h3>
+                    <p>Rp 25.000</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/paket 3.jpeg" alt="Buket Bunga Campur Warna">
+                <div class="card-content-overlay">
+                    <h3>Mawar Krisan gerbera pikok</h3>
+                    <p>Rp 35.000</p>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer>
+        Sebuah buket kecil, kebahagiaan yang besar. Kirimkan senyuman hari ini.
+    </footer>
+</body>
+
+</html>
